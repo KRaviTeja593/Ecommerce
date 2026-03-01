@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Products</title>
+<link rel="stylesheet" href="product.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <h2>SmartRetail</h2>
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+    </div>
+</nav>
+
+<div class="container">
+<h1 class="main-title">Our Products</h1>
+
+
+<div class="category">
+<h2>Fruits</h2>
+<div class="product-grid">
+
+<div class="product"><img src="apple.jfif" width="100" ><h4>Apple</h4><p>₹100</p><select id="apple"></select><button onclick="addToCart('Apple',100,'apple')">Add</button></div>
+<div class="product"><img src="banana.jfif" width="100" ><h4>Banana</h4><p>₹40</p><select id="banana"></select><button onclick="addToCart('Banana',40,'banana')">Add</button></div>
+<div class="product"><img src="orange.jfif" width="100" ><h4>Orange</h4><p>₹80</p><select id="orange"></select><button onclick="addToCart('Orange',80,'orange')">Add</button></div>
+<div class="product"><img src="mango.jfif" width="100" ><h4>Mango</h4><p>₹120</p><select id="mango"></select><button onclick="addToCart('Mango',120,'mango')">Add</button></div>
+<div class="product"><img src="grapes.jfif" width="100" ><h4>Grapes</h4><p>₹90</p><select id="grapes"></select><button onclick="addToCart('Grapes',90,'grapes')">Add</button></div>
+<div class="product"><img src="pineapple.jfif" width="100" ><h4>Pineapple</h4><p>₹60</p><select id="pineapple"></select><button onclick="addToCart('Pineapple',60,'pineapple')">Add</button></div>
+<div class="product"><img src="watermelon.jfif" width="150" ><h4>Watermelon</h4><p>₹30</p><select id="watermelon"></select><button onclick="addToCart('Watermelon',30,'watermelon')">Add</button></div>
+<div class="product"><img src="papaya.jfif" width="100" ><h4>Papaya</h4><p>₹50</p><select id="papaya"></select><button onclick="addToCart('Papaya',50,'papaya')">Add</button></div>
+<div class="product"><img src="guava.jfif" width="100" ><h4>Guava</h4><p>₹70</p><select id="guava"></select><button onclick="addToCart('Guava',70,'guava')">Add</button></div>
+<div class="product"><img src="strawberry.jfif" width="100" ><h4>Strawberry</h4><p>₹150</p><select id="strawberry"></select><button onclick="addToCart('Strawberry',150,'strawberry')">Add</button></div>
+
+</div>
+</div>
+
+<div class="category">
+<h2>Vegetables</h2>
+<div class="product-grid">
+
+<div class="product"><img src="tomato.jfif" width="100" ><h4>Tomato</h4><p>₹30</p><select id="tomato"></select><button onclick="addToCart('Tomato',30,'tomato')">Add</button></div>
+<div class="product"><img src="potato.jfif" width="100" ><h4>Potato</h4><p>₹25</p><select id="potato"></select><button onclick="addToCart('Potato',25,'potato')">Add</button></div>
+<div class="product"><img src="onion.jfif" width="100" ><h4>Onion</h4><p>₹35</p><select id="onion"></select><button onclick="addToCart('Onion',35,'onion')">Add</button></div>
+<div class="product"><img src="carrot.jfif" width="100" ><h4>Carrot</h4><p>₹40</p><select id="carrot"></select><button onclick="addToCart('Carrot',40,'carrot')">Add</button></div>
+<div class="product"><img src="cabbage.jfif" width="100" ><h4>Cabbage</h4><p>₹20</p><select id="cabbage"></select><button onclick="addToCart('Cabbage',20,'cabbage')">Add</button></div>
+
+
+</div>
+</div>
+
+<div class="category">
+<h2>Spices</h2>
+<div class="product-grid">
+
+<div class="product"><img src="turmeric.jfif" width="100"><h4>Turmeric</h4><p>₹200</p><select id="turmeric"></select><button onclick="addToCart('Turmeric',200,'turmeric')">Add</button></div>
+<div class="product"><img src="chilli.jfif" width="100"><h4>Chilli Powder</h4><p>₹250</p><select id="chilli"></select><button onclick="addToCart('Chilli Powder',250,'chilli')">Add</button></div>
+<div class="product"><img src="coriander.jfif" width="100"><h4>Coriander</h4><p>₹180</p><select id="coriander"></select><button onclick="addToCart('Coriander',180,'coriander')">Add</button></div>
+<div class="product"><img src="jeera.jfif" width="100" ><h4>Jeera</h4><p>₹300</p><select id="jeera"></select><button onclick="addToCart('Jeera',300,'jeera')">Add</button></div>
+<div class="product"><img src="mustard.jfif" width="100" ><h4>Mustard</h4><p>₹220</p><select id="mustard"></select><button onclick="addToCart('Mustard',220,'mustard')">Add</button></div>
+
+
+</div>
+</div>
+
+
+<div class="category">
+<h2>Millets</h2>
+<div class="product-grid">
+
+<div class="product"><img src="ragi.jfif" width="100"><h4>Ragi</h4><p>₹60</p><select id="ragi"></select><button onclick="addToCart('Ragi',60,'ragi')">Add</button></div>
+<div class="product"><img src="jowar.jfif" width="100"><h4>Jowar</h4><p>₹55</p><select id="jowar"></select><button onclick="addToCart('Jowar',55,'jowar')">Add</button></div>
+<div class="product"><img src="bajra.jfif" width="100"><h4>Bajra</h4><p>₹50</p><select id="bajra"></select><button onclick="addToCart('Bajra',50,'bajra')">Add</button></div>
+<div class="product"><img src="foxtail.jfif" width="100"><h4>Foxtail Millet</h4><p>₹80</p><select id="foxtail"></select><button onclick="addToCart('Foxtail Millet',80,'foxtail')">Add</button></div>
+<div class="product"><img src="little.jfif" width="100"><h4>Little Millet</h4><p>₹75</p><select id="little"></select><button onclick="addToCart('Little Millet',75,'little')">Add</button></div>
+
+
+</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 SmartRetail
+</footer>
+
+<script>
+document.querySelectorAll("select").forEach(select => {
+select.innerHTML = `
+<option value="1">1 Kg</option>
+<option value="2">2 Kg</option>
+<option value="3">3 Kg</option>
+<option value="4">4 Kg</option>
+<option value="5">5 Kg</option>
+<option value="10">10 Kg</option>
+`;
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup - SmartRetail</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+<div class="signup-container">
+    <div class="card">
+        <h2>Create Account</h2>
+
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+        <input type="password" id="confirm" placeholder="Confirm Password">
+
+        <button onclick="signup()">Register</button>
+
+        <p>Already have an account? 
+            <a href="login.html">Login</a>
+        </p>
+    </div>
+</div>
+
+<script>
+function signup() {
+    let password = document.getElementById("password").value;
+    let confirm = document.getElementById("confirm").value;
+
+    if(password !== confirm) {
+        alert("Passwords do not match");
+        return;
+    }
+
+    alert("Account Created Successfully!");
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>

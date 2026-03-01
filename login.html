@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - SmartRetail</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-container">
+    <div class="card">
+        <h2>Login</h2>
+
+        <input type="email" id="email" placeholder="Enter Email">
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button onclick="login()">Login</button>
+
+        <p>Don't have an account? 
+            <a href="signup.html">Signup</a>
+        </p>
+    </div>
+</div>
+
+<script>
+function login() {
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    if(email === "ravimahi@gmail.com" && password === "password123") {
+        alert("Login Successful!");
+        window.location.href = "index.html";
+    } else {
+        alert("Invalid email or password");
+    }
+}
+</script>
+
+</body>
+</html>
